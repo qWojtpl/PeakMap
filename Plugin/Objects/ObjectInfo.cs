@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace PeakMap.Objects;
 
-public class LuggageInfo
+public class ObjectInfo
 {
     
     public string Name { get; set; }
