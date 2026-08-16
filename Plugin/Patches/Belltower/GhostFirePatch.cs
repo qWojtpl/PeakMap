@@ -2,7 +2,7 @@ using System.Linq;
 using HarmonyLib;
 using PeakMap.Managers;
 
-namespace PeakMap.Patches;
+namespace PeakMap.Patches.Belltower;
 
 [HarmonyPatch(typeof(GhostFire))]
 public class GhostFirePatch

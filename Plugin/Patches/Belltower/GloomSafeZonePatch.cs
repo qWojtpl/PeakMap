@@ -3,7 +3,7 @@ using Peak;
 using PeakMap.Managers;
 using PeakMap.Objects;
 
-namespace PeakMap.Patches;
+namespace PeakMap.Patches.Belltower;
 
 [HarmonyPatch(typeof(GloomSafeZone))]
 public class GloomSafeZonePatch
