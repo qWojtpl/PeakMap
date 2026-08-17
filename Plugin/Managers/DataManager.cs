@@ -3,20 +3,23 @@ using System.IO;
 using System.Linq;
 using Newtonsoft.Json;
 using PeakMap.Objects;
-using UnityEngine;
 
 namespace PeakMap.Managers;
 
-public abstract class BaseManager
+public abstract class DataManager
 {
     
-    protected static void CreateData(int level, List<ObjectInfo> objects, string fileSuffix)
+    public static readonly List<ObjectInfo> LuggageList = new();
+    public static readonly List<ObjectInfo> BelltowerList = new();
+    public static readonly List<ObjectInfo> AnimalList = new();
+    public static readonly List<ObjectInfo> AmuletList = new();
+    
+    public static void CreateData(int level, List<ObjectInfo> objects, string fileSuffix)
     {
         
         foreach (ObjectInfo info in objects)
         {
-            Vector2 positionOnScreen = new Vector2();
-            if (ScreenshotManager.GetObjectScreenPosition(level, info.Position, out positionOnScreen))
+            if (ScreenshotManager.GetObjectScreenPosition(level, info.Position, out var positionOnScreen))
             {
                 info.PositionOnScreen = positionOnScreen;
             }

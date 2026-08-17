@@ -70,7 +70,7 @@ function createLuggage(frame) {
             "luggage" + currentLevel,
             json[i].PositionOnScreen[0], 
             json[i].PositionOnScreen[1], 
-            json[i].Name,
+            json[i].DisplayName,
             "red",
             `${json[i].Name}.png`
         );
@@ -106,7 +106,7 @@ function createBelltowers(frame) {
             "belltower" + currentLevel,
             json[i].PositionOnScreen[0], 
             json[i].PositionOnScreen[1], 
-            json[i].Name,
+            json[i].DisplayName,
             "purple",
             `${json[i].Name}.png`
         );
@@ -126,38 +126,74 @@ function switchBelltowers(checkbox) {
     updateZoom();
 }
 
-// Capybara
+// Animals
 
-let capybara = [];
+let animals = [];
 
-function createCapybara(frame) {
+function createAnimals(frame) {
     const frameDocument = frame.contentDocument || frame.contentWindow.document;
     const rawText = frameDocument.documentElement.textContent;
     const json = JSON.parse(rawText);
-    if(!document.getElementById("capybara-checkbox").checked) {
+    if(!document.getElementById("animals-checkbox").checked) {
         return;
     }
     for(let i = 0; i < json.length; i++) {
-        capybara[i] = createPoint(
-            "capybara" + currentLevel,
+        animals[i] = createPoint(
+            "animals" + currentLevel,
             json[i].PositionOnScreen[0], 
             json[i].PositionOnScreen[1], 
-            json[i].Name,
+            json[i].DisplayName,
             "brown",
             `${json[i].Name}.png`
         );
     }
 }
 
-function removeCapybara(level) {
-    removePoints("capybara" + level);
+function removeAnimals(level) {
+    removePoints("animals" + level);
 }
 
-function switchCapybara(checkbox) {
+function switchAnimals(checkbox) {
     if(checkbox.checked) {
-        createCapybara(document.getElementById("capybara-frame"));
+        createAnimals(document.getElementById("animals-frame"));
     } else {
-        removeCapybara(currentLevel);
+        removeAnimals(currentLevel);
+    }
+    updateZoom();
+}
+
+// Amulets
+
+let amulets = [];
+
+function createAmulets(frame) {
+    const frameDocument = frame.contentDocument || frame.contentWindow.document;
+    const rawText = frameDocument.documentElement.textContent;
+    const json = JSON.parse(rawText);
+    if(!document.getElementById("amulets-checkbox").checked) {
+        return;
+    }
+    for(let i = 0; i < json.length; i++) {
+        amulets[i] = createPoint(
+            "amulets" + currentLevel,
+            json[i].PositionOnScreen[0], 
+            json[i].PositionOnScreen[1], 
+            json[i].DisplayName + " AMULET",
+            "gray",
+            `${json[i].Name}.png`
+        );
+    }
+}
+
+function removeAmulets(level) {
+    removePoints("amulets" + level);
+}
+
+function switchAmulets(checkbox) {
+    if(checkbox.checked) {
+        createAmulets(document.getElementById("amulets-frame"));
+    } else {
+        removeAmulets(currentLevel);
     }
     updateZoom();
 }
@@ -167,6 +203,8 @@ function switchCapybara(checkbox) {
 let tomb = [];
 
 function createTomb(frame) {
+    //todo
+    return;
     const frameDocument = frame.contentDocument || frame.contentWindow.document;
     const rawText = frameDocument.documentElement.textContent;
     const json = JSON.parse(rawText);
@@ -178,7 +216,7 @@ function createTomb(frame) {
             "tomb" + currentLevel,
             json[i].PositionOnScreen[0], 
             json[i].PositionOnScreen[1], 
-            json[i].Name,
+            json[i].DisplayName,
             "gold",
             `${json[i].Name}.png`
         );
@@ -232,7 +270,8 @@ function removePoints(clazz) {
 function removeAll(level) {
     removeLuggage(level);
     removeBelltowers(level);
-    removeCapybara(level);
+    removeAnimals(level);
+    removeAmulets(level);
     removeTomb(level);
 }
 
@@ -280,8 +319,9 @@ function loadLevel(level) {
                 map.loading = false;
                 document.getElementById("luggage-frame").src = "./data/level_" + level + "_luggage.json" + getURLAddition(); 
                 document.getElementById("belltowers-frame").src = "./data/level_" + level + "_belltowers.json" + getURLAddition(); 
-                document.getElementById("capybara-frame").src = "./data/level_" + level + "_capybara.json" + getURLAddition(); 
-                document.getElementById("tomb-frame").src = "./data/level_" + level + "_tomb.json" + getURLAddition(); 
+                document.getElementById("animals-frame").src = "./data/level_" + level + "_animals.json" + getURLAddition(); 
+                document.getElementById("amulets-frame").src = "./data/level_" + level + "_amulets.json" + getURLAddition(); 
+                // document.getElementById("tomb-frame").src = "./data/level_" + level + "_tomb.json" + getURLAddition(); 
                 for(let i = 0; i < buttons.length; i++) {
                     buttons[i].disabled = false;
                 }
