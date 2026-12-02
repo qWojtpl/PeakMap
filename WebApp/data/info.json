@@ -1,0 +1,702 @@
+{
+    "StartDate": "28-10-2026",
+    "StartLevel": "Level_85",
+    "LevelBiomes": {
+        "Level_85": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_86": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_87": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_88": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_89": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_90": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_91": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_92": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_93": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_94": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_95": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_100": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_101": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_102": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_103": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_104": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_105": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_106": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_107": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_108": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_109": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_110": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_111": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_112": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_113": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_114": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_115": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_116": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_117": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_118": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_119": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_120": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_96": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_97": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_98": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_99": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_128": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_129": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_130": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_131": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_132": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_133": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_134": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_135": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_136": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_137": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_138": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_139": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_140": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_141": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_142": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_143": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_144": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_145": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_146": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_147": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_148": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_149": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_150": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_151": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_152": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_153": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_154": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_155": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_156": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_157": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_158": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_159": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_160": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_161": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_162": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_163": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_164": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_165": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_166": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_167": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_168": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_169": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_170": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_171": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_172": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_173": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_174": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_175": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_176": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_177": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_178": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_179": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_180": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_181": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_182": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_183": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_184": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_185": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_186": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_187": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_188": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_189": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_190": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_191": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_192": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_193": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_194": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_195": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_196": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_197": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_198": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_199": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_200": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_121": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_122": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_123": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Swamp"
+        ],
+        "Level_124": [
+            "Shore",
+            "Tropics",
+            "Alpine",
+            "Volcano"
+        ],
+        "Level_125": [
+            "Shore",
+            "Roots",
+            "Alpine",
+            "Swamp"
+        ],
+        "Level_126": [
+            "Shore",
+            "Tropics",
+            "Mesa",
+            "Volcano"
+        ],
+        "Level_127": [
+            "Shore",
+            "Roots",
+            "Mesa",
+            "Swamp"
+        ]
+    }
+}
